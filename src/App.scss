@@ -1,0 +1,163 @@
+body, html {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+span, h1, h2, p, label {
+  color: #2d3748;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.wrapper {
+  display: flex;
+  gap: 30px;
+  min-height: 100vh;
+  padding: 20px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.main {
+  &__wrapper {
+    margin-top: 40px;
+  }
+}
+
+.section {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.error {
+  position: absolute;
+  color: #e53e3e;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  font-weight: 500;
+}
+
+// Стили для DatePicker
+.react-datepicker-wrapper {
+  width: 100%;
+  
+  .react-datepicker__input-container {
+    width: 100%;
+    
+    input {
+      width: 100%;
+      height: 50px;
+      background: rgba(255, 255, 255, 0.95);
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 0 16px;
+      font-size: 1rem;
+      color: #2d3748;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      font-family: inherit;
+      
+      &:focus {
+        outline: none;
+        border-color: #667eea;
+        background: white;
+        box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+      }
+      
+      &:hover {
+        border-color: #cbd5e0;
+      }
+    }
+  }
+}
+
+.react-datepicker {
+  font-family: inherit;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  
+  &__header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-bottom: none;
+    padding-top: 20px;
+    border-radius: 0;
+  }
+  
+  &__current-month {
+    color: white;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  
+  &__day-name {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 600;
+  }
+  
+  &__day {
+    color: #2d3748;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    
+    &:hover {
+      background: rgba(102, 126, 234, 0.1);
+      border-radius: 8px;
+    }
+    
+    &--selected {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      font-weight: 600;
+      
+      &:hover {
+        background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+      }
+    }
+    
+    &--today {
+      background: rgba(102, 126, 234, 0.2);
+      font-weight: 600;
+    }
+    
+    &--disabled {
+      color: #cbd5e0;
+      cursor: not-allowed;
+    }
+  }
+  
+  &__month {
+    margin: 10px;
+  }
+  
+  &__navigation {
+    top: 15px;
+    
+    &-icon {
+      &::before {
+        border-color: white;
+      }
+    }
+  }
+  
+  &__triangle {
+    display: none;
+  }
+}

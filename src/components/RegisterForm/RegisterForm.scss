@@ -1,0 +1,82 @@
+.form {
+    display: flex;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 600px;
+    min-height: 550px;
+    padding: 50px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    
+    &:hover {
+        box-shadow: 0 25px 70px rgba(0, 0, 0, 0.2);
+    }
+    
+    &__input-sum {
+        width: 100%;
+        display: flex;
+        align-items: flex-end;
+        gap: 16px;
+        
+        .input {
+            flex: 1;
+        }
+        
+        .select {
+            width: 120px;
+            flex-shrink: 0;
+        }
+        
+        &-currency-select {
+            height: 50px;
+        }
+    }
+
+    &__datepicker {
+        width: 100%;
+        
+        .input__label {
+            display: block;
+            font-weight: 600;
+            color: #4a5568;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+        
+        .date-picker {
+            width: 100%;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.95);
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 0 16px;
+            font-size: 1rem;
+            color: #2d3748;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            
+            &:focus {
+                outline: none;
+                border-color: #667eea;
+                background: white;
+                box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+            }
+            
+            &:hover {
+                border-color: #cbd5e0;
+            }
+        }
+    }
+
+    &__button {
+        margin-top: 10px;
+    }
+}

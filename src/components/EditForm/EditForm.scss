@@ -1,0 +1,10 @@
+.form-buttons {
+  width: 100%;
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+  
+  .button {
+    flex: 1;
+  }
+}
